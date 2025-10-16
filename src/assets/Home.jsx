@@ -29,7 +29,7 @@ function Home() {
   const [loading, setLoading] = useState(false);
   const iframeRef = useRef(null);
   const ai = new GoogleGenAI({
-    apiKey: "AIzaSyCttYER3w0wcSn4DbDtOo5IEoR2v47gxVU",
+    apiKey: process.env.REACT_APP_GOOGLE_API_KEY,
   });
  async function main() {
   setLoading(true);
