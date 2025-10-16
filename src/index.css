@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+
+body{
+    background-color: black;
+    color: white;
+    font-family: 'Poppins', sans-serif;
+    overflow: hidden;
+    
+
+
+}
+
+    .gradient-text {
+  background: conic-gradient(at top, #c084fc, #a855f7);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  font-weight: bold;
+  
+}
+.icon{
+    font-size: 20px;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+    border-radius: 50%;
+    padding: 15px;
+    /* border: 1px solid gray; */
+}
